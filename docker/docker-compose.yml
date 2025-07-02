@@ -10,12 +10,14 @@ networks:
   dspacenet:
 services:
   dspace-angular:
+    env_file:
+      - ../.env
     restart: unless-stopped
     container_name: dspace-angular${INSTANCE}
     environment:
       TZ: ${TIMEZONE:-Europe/Bratislava}
       DSPACE_UI_SSL: 'false'
-      DSPACE_UI_HOST: dspace-angular
+      DSPACE_UI_HOST: localhost
       # Use only `4000`, not the {UI_PORT} from the .env because in the container it is always `4000`
       DSPACE_UI_PORT: 4000
       DSPACE_UI_NAMESPACE: ${DSPACE_UI_NAMESPACE:-/}
