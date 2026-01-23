@@ -111,7 +111,7 @@
     "jwt-decode": "^3.1.2",
     "klaro": "^0.7.18",
     "lindat-common": "^1.5.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "lru-cache": "^7.14.1",
     "markdown-it": "^13.0.1",
     "markdown-it-mathjax3": "^4.3.2",
